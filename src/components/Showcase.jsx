@@ -1416,10 +1416,7 @@ function ConceptViewer() {
           ))}
         </ol>
         <div className="v2-concept-actions">
-          <a className="btn" href={asset('/designkonzept-beispiel.pdf')} target="_blank" rel="noopener noreferrer">
-            Konzept als PDF <span aria-hidden="true">↗</span>
-          </a>
-          <a className="btn btn-ghost" href={href('/#kontakt')}>
+          <a className="btn" href={href('/#kontakt')}>
             Eigenes Konzept anfragen
           </a>
         </div>
