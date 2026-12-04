@@ -4,7 +4,6 @@
 
 - **Bildrechte der V2-Fotos klären** (Redesign-Entwurf und Grafikpaket): Herkunft und Lizenz für kommerzielle Nutzung prüfen.
 - **Weitere Referenzen ergänzen:** Kundenprojekte in `src/content.js` → `labItems` eintragen (`type: 'Referenz'`, `url: 'https://…'`, Bild nach `public/images/`).
-- **V2 oder V1 veröffentlichen?** Entscheiden, welche Version online geht. V2 hat eigenes Git-Repository noch nicht angelegt.
 - **Steuerstatus** klären (Kleinunternehmer oder Regelbesteuerung), dann in `src/content.js` `pricing.vatMode` auf `'klein'` oder `'regel'` setzen. Der Hinweis unter den Preisen ändert sich automatisch.
 - **Referenzen** liefern: sobald echte Kundenprojekte da sind, kommen sie auf die Seite (der ausgeblendete Abschnitt „Eigene Apps“ in `Sections.jsx` kann dafür wiederverwendet werden).
 - **Hosting bei netcup** einrichten: Webhosting 1000 buchen, Domain zuordnen, SSL, Postfach kontakt@camboapps.de, hochladen (Schritt für Schritt in `DEPLOY.md`). Hoster ist in der Datenschutzerklärung schon eingetragen.
@@ -16,6 +15,7 @@
 
 ## Erledigt
 
+- **Handy-Ansicht Musterkonzept, Schreinerei-Demo entfernt** (04.12.2026): Musterkonzept auf Handy und Tablet untereinander mit Vorschau über die volle Breite; interaktive Schreinerei-Demo aus den Beispielen entfernt (Timber & Soul bleibt im Cambo Lab). V2 ist die veröffentlichte Version.
 - **Musterkonzept und kompakte Leistungen** (04.12.2026): Im Cambo Lab ein Seitenbetrachter „So sieht Ihr Angebot aus“ mit dem 8-seitigen Musterkonzept (fiktiver Kunde Bergmann), Seitenauswahl, Pfeilen, Miniaturen und Download als PDF (`public/designkonzept-beispiel.pdf`, verkleinert auf 1,3 MB). Leistungen als schmale Karten in zwei Spalten mit kleinem Bild links.
 - **Cambo Lab mit echten Links** (04.12.2026): KlickUmi (klickumi.de) und LuvLee (luvlee-amber.vercel.app) als eigene Apps mit Bildern aus dem Grafikpaket, Timber & Soul (demo-schreinerei-five.vercel.app) und Ember & Bean (demo-cafe-six.vercel.app) als fiktive Designstudien. Übrige Karten entfernt.
 - **Bilder nachjustiert** (04.12.2026): „Warum Cambo?“ wieder mit Logo-Grafik, Branchen-Abschnitt ohne Bild, Karten-Bilder im Format 4:3, damit Webseiten- und App-Bild ganz zu sehen sind, neues Bild „Digitale Rechnungsverwaltung“ bei E-Rechnung.

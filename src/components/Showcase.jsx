@@ -1223,19 +1223,6 @@ const examples = [
     Demo: StarterDemo,
   },
   {
-    id: 'website',
-    tab: 'Website zum Durchklicken',
-    company: 'Schreinerei Alpholz',
-    kind: 'Webseite',
-    title: 'Eine Website, die Anrufe bringt',
-    situation: 'Ein Schreinerbetrieb mit sechs Mitarbeitenden wird online kaum gefunden, die alte Seite ist auf dem Handy nicht lesbar.',
-    solution: 'Klare Startseite mit Anruf-Knopf, eigene Seiten pro Leistung, Referenz-Galerie mit Filter und Großansicht, „Über uns“ mit Team und Öffnungszeiten und ein Anfrageformular, das die gewünschte Leistung gleich mitnimmt. Perfekt auf dem Handy.',
-    package: 'Paket „Standard“',
-    price: '1.490 €',
-    benefit: 'Mehr Anfragen aus der Region, weniger Erklärungsbedarf am Telefon.',
-    Demo: WebsiteDemo,
-  },
-  {
     id: 'auftrag',
     tab: 'Digitaler Auftragszettel',
     company: 'Elektro Funkenflug',
@@ -1286,7 +1273,7 @@ export default function Showcase({ page = false }) {
             </h2>
           )}
           <p className="section-lead">
-            Vier typische Projekte zum Ausprobieren, von der fertigen Website für Selbstständige bis zur KI. Die Firmen
+            Drei typische Projekte zum Ausprobieren, von der fertigen Website für Selbstständige bis zur KI. Die Firmen
             sind erfunden, die Lösungen sind genau so umsetzbar.
           </p>
         </div>
