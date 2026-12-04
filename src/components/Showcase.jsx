@@ -1338,6 +1338,8 @@ export default function Showcase({ page = false }) {
 }
 
 // V2: Cambo Lab – Referenzen, Designstudien & Demos (Daten in content.js → labItems)
+const isFictive = (it) => it.type === 'Designstudie' || it.type === 'Demo'
+
 function DesignStudies() {
   const [open, setOpen] = useState(null)
   useEffect(() => {
@@ -1350,38 +1352,41 @@ function DesignStudies() {
     <div className="v2-studies">
       <div className="v2-studies-head reveal">
         <p className="eyebrow">Referenzen · Designstudien · Demos</p>
-        <h3>Was möglich ist, zum Anschauen</h3>
-        <p>Designstudien und Demos zeigen die gestalterische Bandbreite. Echte Kundenprojekte kommen als Referenzen dazu, mit Link zur fertigen Website.</p>
+        <h3>Designstudien und eigene Apps</h3>
+        <p>Zwei fiktive Designstudien, die zeigen, wie weit Gestaltung gehen kann, und zwei Apps, die ich selbst entwickelt habe. Alle zum Ausprobieren.</p>
       </div>
       <div className="v2-gallery">
         {labItems.map((st) => (
           <button key={st.img} className="v2-card reveal" onClick={() => setOpen(st)}>
             <img src={asset(`/images/${st.img}.webp`)} alt="" loading="lazy" />
-            <small className={`v2-type v2-type-${st.type.toLowerCase()}`}>{st.type === 'Referenz' ? 'Referenz' : `${st.type} · fiktiv`}</small>
+            <small className={`v2-type v2-type-${st.type.toLowerCase()}`}>{isFictive(st) ? `${st.type} · fiktiv` : st.type}</small>
             <strong>
               {st.title} <span aria-hidden="true">↗</span>
             </strong>
             <span>{st.kind}</span>
+            {st.url && <em className="v2-card-link">{st.url.replace(/^https?:\/\/(www\.)?/, '')} ↗</em>}
           </button>
         ))}
       </div>
       {open && (
         <div className="v2-modal" role="dialog" aria-modal="true" aria-label={open.title} onClick={() => setOpen(null)}>
-          <div onClick={(e) => e.stopPropagation()}>
-            <button className="v2-modal-close" onClick={() => setOpen(null)}>
-              Schließen ×
+          <div className="v2-modal-box" onClick={(e) => e.stopPropagation()}>
+            <button className="v2-modal-close" onClick={() => setOpen(null)} aria-label="Schließen">
+              ×
             </button>
             <img src={asset(`/images/${open.img}.webp`)} alt="" />
-            <small>
-              {open.type === 'Referenz' ? 'Referenz' : `${open.type} · fiktiv`} · {open.kind}
-            </small>
-            <h3>{open.title}</h3>
-            <p>{open.text}</p>
-            {open.url && (
-              <a className="btn v2-modal-link" href={open.url} target="_blank" rel="noopener noreferrer">
-                Website ansehen <span aria-hidden="true">↗</span>
-              </a>
-            )}
+            <div className="v2-modal-text">
+              <small>
+                {isFictive(open) ? `${open.type} · fiktiv` : open.type} · {open.kind}
+              </small>
+              <h3>{open.title}</h3>
+              <p>{open.text}</p>
+              {open.url && (
+                <a className="btn v2-modal-link" href={open.url} target="_blank" rel="noopener noreferrer">
+                  {open.cta || 'Website ansehen'} <span aria-hidden="true">↗</span>
+                </a>
+              )}
+            </div>
           </div>
         </div>
       )}

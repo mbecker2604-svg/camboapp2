@@ -3,7 +3,7 @@
 ## Offen – braucht deine Entscheidung oder Zuarbeit
 
 - **Bildrechte der V2-Fotos klären** (Redesign-Entwurf und Grafikpaket): Herkunft und Lizenz für kommerzielle Nutzung prüfen.
-- **Referenzen verlinken:** fertige Kundenwebsites in `src/content.js` → `labItems` eintragen (`type: 'Referenz'`, `url: 'https://…'`, Bild nach `public/images/`).
+- **Weitere Referenzen ergänzen:** Kundenprojekte in `src/content.js` → `labItems` eintragen (`type: 'Referenz'`, `url: 'https://…'`, Bild nach `public/images/`).
 - **V2 oder V1 veröffentlichen?** Entscheiden, welche Version online geht. V2 hat eigenes Git-Repository noch nicht angelegt.
 - **Steuerstatus** klären (Kleinunternehmer oder Regelbesteuerung), dann in `src/content.js` `pricing.vatMode` auf `'klein'` oder `'regel'` setzen. Der Hinweis unter den Preisen ändert sich automatisch.
 - **Referenzen** liefern: sobald echte Kundenprojekte da sind, kommen sie auf die Seite (der ausgeblendete Abschnitt „Eigene Apps“ in `Sections.jsx` kann dafür wiederverwendet werden).
@@ -16,6 +16,7 @@
 
 ## Erledigt
 
+- **Cambo Lab mit echten Links** (04.12.2026): KlickUmi (klickumi.de) und LuvLee (luvlee-amber.vercel.app) als eigene Apps mit Bildern aus dem Grafikpaket, Timber & Soul (demo-schreinerei-five.vercel.app) und Ember & Bean (demo-cafe-six.vercel.app) als fiktive Designstudien. Übrige Karten entfernt.
 - **Bilder nachjustiert** (04.12.2026): „Warum Cambo?“ wieder mit Logo-Grafik, Branchen-Abschnitt ohne Bild, Karten-Bilder im Format 4:3, damit Webseiten- und App-Bild ganz zu sehen sind, neues Bild „Digitale Rechnungsverwaltung“ bei E-Rechnung.
 - **Grafikpaket eingebaut, helles Design sanfter, Cambo Lab erweitert** (04.12.2026): Bilder in Leistungen, Branchen, „Warum Cambo?“ und Startbild (hell: Sonnenaufgang); Cambo Lab mit 6 Karten (Designstudien & Demos, vorbereitet für Referenzen mit Link); helles Design mit Salbei, weichen Schatten und runderen Ecken.
 - **Version 2 angelegt** (04.12.2026): komplette Website im Look des Redesigns (Waldgrün, Creme, Limette), Foto-Startbild „Große Ideen. Für kleine Unternehmen.“, Wortmarke cambo.apps, nummerierte Abschnitte, Cambo Lab mit Designstudien, neue Icons und neues Vorschaubild. Alle Inhalte und Funktionen aus Version 1 bleiben.

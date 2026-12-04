@@ -609,13 +609,11 @@ export const eInvoiceInfo = {
 }
 
 // ===== Cambo Lab: Referenzen, Designstudien & Demos (V2) =====
-// type: 'Referenz' (echtes Kundenprojekt), 'Designstudie' (fiktiv, zeigt Gestaltung) oder 'Demo' (fiktiv, zum Ausprobieren).
-// url: Link zur fertigen Website eintragen, dann erscheint „Website ansehen ↗“. Leer lassen = nur Großansicht.
+// type: 'App' oder 'Referenz' (echte Projekte), 'Designstudie' bzw. 'Demo' (fiktiv, wird als „fiktiv“ markiert).
+// url: Link zur Website/App, erscheint als Knopf in der Großansicht. Bild liegt in public/images/<img>.webp
 export const labItems = [
-  { img: 'timber', type: 'Designstudie', title: 'Timber & Soul', kind: 'Immersive Möbelwelt', text: 'Eine Schreinerei inszeniert Massivholz-Möbel wie im Magazin: große Bilder, ruhige Typografie, Anfrage direkt am Produkt.', url: '' },
-  { img: 'coffee', type: 'Designstudie', title: 'Ember & Bean', kind: 'Cinematic Commerce', text: 'Eine kleine Rösterei verkauft online: Bewegung, Wärme und ein Shop, der sich wie ein Besuch in der Rösterei anfühlt.', url: '' },
-  { img: 'alpen-chalet', type: 'Designstudie', title: 'Chalet Bergzeit', kind: 'Ferienvermietung', text: 'Ein Ferienchalet im Allgäu mit eigener Website: Stimmung, Ausstattung, Belegungskalender und Direktanfrage ohne Portal-Provision.', url: '' },
-  { img: 'smart-home-app', type: 'Demo', title: 'Habitat', kind: 'Smart-Home-App', text: 'Gäste steuern Licht, Kamin und Heizung per App und finden alle Infos zum Aufenthalt an einem Ort.', url: '' },
-  { img: 'terminbuchung-app', type: 'Demo', title: 'Termin am Hang', kind: 'Terminbuchung', text: 'Kundinnen und Kunden buchen freie Termine selbst, mit Erinnerung per E-Mail. Ideal für Praxis, Salon und Studio.', url: '' },
-  { img: 'analytics-am-gebirgsbach', type: 'Demo', title: 'Bergbach Analytics', kind: 'Dashboard-App', text: 'Umsätze, Anfragen und Termine auf einen Blick, verständlich aufbereitet statt in zehn Tabellen.', url: '' },
+  { img: 'timber', type: 'Designstudie', title: 'Timber & Soul', kind: 'Schreinerei · Immersive Möbelwelt', text: 'Eine Schreinerei inszeniert Massivholz-Möbel wie im Magazin: große Bilder, ruhige Typografie, Anfrage direkt am Produkt.', url: 'https://demo-schreinerei-five.vercel.app' },
+  { img: 'coffee', type: 'Designstudie', title: 'Ember & Bean', kind: 'Café & Rösterei · Cinematic Commerce', text: 'Eine kleine Rösterei verkauft online: Bewegung, Wärme und ein Shop, der sich wie ein Besuch in der Rösterei anfühlt.', url: 'https://demo-cafe-six.vercel.app' },
+  { img: 'klickumi', type: 'App', title: 'KlickUmi', kind: 'Lern-App · Sicher im Netz', text: 'Web-App für Privatpersonen und Familien: In täglichen Lerneinheiten von wenigen Minuten lernt man spielerisch, Online-Betrug, Phishing und Fake-Anrufe zu erkennen. Mit Tageszielen, Fortschritt und Pinguin-Begleiter.', url: 'https://www.klickumi.de', cta: 'Zu KlickUmi' },
+  { img: 'luvlee', type: 'App', title: 'LuvLee', kind: 'Lern-App · Wassersport', text: 'Web-App, mit der man die Theorie für Kitesurfen, Windsurfen, Wingfoilen und SUP digital lernt, damit man sicher aufs Wasser kommt. Lässt sich wie eine App auf den Startbildschirm legen.', url: 'https://luvlee-amber.vercel.app', cta: 'Zu LuvLee' },
 ]

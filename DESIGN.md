@@ -12,7 +12,7 @@ Version 2 übernimmt Inhalte und Funktionen von Version 1 und setzt sie im Look 
 - **Helles Design:** Creme und Wald, umschaltbar wie bisher. Standard bleibt dunkel.
 
 - **Grafikpaket (04.12.2026):** Bilder aus `cambo-apps-grafikpaket` in `public/images/`: Leistungs-Karten (alle Karten-Bilder im Format 4:3, damit Webdesign- und App-Bild ganz zu sehen sind, digitale Topografie, digitale Rechnungsverwaltung bei E-Rechnung, App-Design Natur, Digitalstudio), Cambo Lab (Chalet, Smart-Home-App, Terminbuchung, Analytics). Im hellen Design zeigt das Startbild den Allgäuer Sonnenaufgang statt des Waldes.
-- **Cambo Lab:** Referenzen, Designstudien und Demos als Karten. Daten in `src/content.js` → `labItems`; mit `type: 'Referenz'` und einer `url` wird daraus ein echtes Referenzprojekt mit Link „Website ansehen ↗“.
+- **Cambo Lab:** vier Karten mit Link: die eigenen Apps KlickUmi und LuvLee (Kategorie „App“) und die fiktiven Designstudien Timber & Soul und Ember & Bean. Referenzen, Designstudien und Demos als Karten. Daten in `src/content.js` → `labItems`; mit `type: 'Referenz'` und einer `url` wird daraus ein echtes Referenzprojekt mit Link „Website ansehen ↗“.
 - **Helles Design (sanfter):** warmes Off-White `#f4f3ee`, Salbei-Grün `#6f9446` statt Schwarz für Buttons, weiche Schatten, rundere Ecken (20 px Karten, 12 px Buttons), Startangebot und Preisrechner in Salbei statt Waldnacht.
 
 **Bilder:** Die Fotos stammen aus dem Redesign-Entwurf und dem Grafikpaket. Vor der Veröffentlichung klären, woher sie stammen und ob sie kommerziell genutzt werden dürfen (z. B. KI-generiert oder Stockfoto mit Lizenz).
