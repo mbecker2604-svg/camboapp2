@@ -462,16 +462,16 @@ main > section.contact .eyebrow:first-of-type::before {
   .v2-modal-box .v2-modal-close { top: -10px; right: -6px; }
 }
 
-/* Leistungen kompakt: Bild links klein, Text rechts, zwei Spalten */
-.services { grid-template-columns: repeat(2, 1fr); gap: 14px; }
-.service { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; padding: 12px 18px 12px 12px; }
-.service:hover { transform: translateY(-3px); }
+/* Leistungen kompakt: Bild links klein, Text rechts, zwei Spalten (nur Abschnitt Leistungen) */
+#leistungen .services { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+#leistungen .service { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; padding: 12px 18px 12px 12px; }
+#leistungen .service:hover { transform: translateY(-3px); }
 .v2-service-media { margin: 0; aspect-ratio: 4 / 3; border-radius: 10px; grid-row: span 3; }
 .v2-service-media + .service-icon { display: none; }
-.service h3 { margin: 0 0 4px; font-size: 1.1rem; }
-.service p { margin: 0; font-size: 0.88rem; line-height: 1.5; }
-@media (max-width: 860px) { .services { grid-template-columns: 1fr; } }
-@media (max-width: 520px) { .service { grid-template-columns: 96px 1fr; gap: 12px; } .service p { font-size: 0.82rem; } }
+#leistungen .service h3 { margin: 0 0 4px; font-size: 1.1rem; }
+#leistungen .service p { margin: 0; font-size: 0.88rem; line-height: 1.5; }
+@media (max-width: 860px) { #leistungen .services { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { #leistungen .service { grid-template-columns: 96px 1fr; gap: 12px; } #leistungen .service p { font-size: 0.82rem; } }
 
 /* Musterkonzept: Seitenbetrachter */
 .v2-concept { margin-top: 64px; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 4vw, 48px); align-items: start; }

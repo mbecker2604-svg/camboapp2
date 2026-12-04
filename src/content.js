@@ -613,7 +613,7 @@ export const eInvoiceInfo = {
 // url: Link zur Website/App, erscheint als Knopf in der Großansicht. Bild liegt in public/images/<img>.webp
 export const labItems = [
   { img: 'timber', type: 'Designstudie', title: 'Timber & Soul', kind: 'Schreinerei · Immersive Möbelwelt', text: 'Eine Schreinerei inszeniert Massivholz-Möbel wie im Magazin: große Bilder, ruhige Typografie, Anfrage direkt am Produkt.', url: 'https://demo-schreinerei-five.vercel.app' },
-  { img: 'coffee', type: 'Designstudie', title: 'Ember & Bean', kind: 'Café & Rösterei · Cinematic Commerce', text: 'Eine kleine Rösterei verkauft online: Bewegung, Wärme und ein Shop, der sich wie ein Besuch in der Rösterei anfühlt.', url: 'https://demo-cafe-six.vercel.app' },
+  { img: 'pixelwerk', type: 'Designstudie', title: 'Pixelwerk', kind: 'Gaming-Startup · Retro neu gedacht', text: 'Ein kleines Gaming-Studio zeigt Retro-Spiele mit modernem Auftritt: Schwarz, Neonrot und Pixel-Ästhetik, Shop, Studio und Spiel direkt im Browser.', url: 'https://pixelwerk-sand.vercel.app' },
   { img: 'klickumi', type: 'App', title: 'KlickUmi', kind: 'Lern-App · Sicher im Netz', text: 'Web-App für Privatpersonen und Familien: In täglichen Lerneinheiten von wenigen Minuten lernt man spielerisch, Online-Betrug, Phishing und Fake-Anrufe zu erkennen. Mit Tageszielen, Fortschritt und Pinguin-Begleiter.', url: 'https://www.klickumi.de', cta: 'Zu KlickUmi' },
   { img: 'luvlee', type: 'App', title: 'LuvLee', kind: 'Lern-App · Wassersport', text: 'Web-App, mit der man die Theorie für Kitesurfen, Windsurfen, Wingfoilen und SUP digital lernt, damit man sicher aufs Wasser kommt. Lässt sich wie eine App auf den Startbildschirm legen.', url: 'https://luvlee-amber.vercel.app', cta: 'Zu LuvLee' },
 ]

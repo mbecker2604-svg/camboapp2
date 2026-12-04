@@ -15,9 +15,10 @@
 
 ## Erledigt
 
+- **Pixelwerk statt Ember & Bean** (04.12.2026): neue fiktive Designstudie „Pixelwerk“ (Gaming-Startup, pixelwerk-sand.vercel.app) im Cambo Lab.
 - **Handy-Ansicht Musterkonzept, Schreinerei-Demo entfernt** (04.12.2026): Musterkonzept auf Handy und Tablet untereinander mit Vorschau über die volle Breite; interaktive Schreinerei-Demo aus den Beispielen entfernt (Timber & Soul bleibt im Cambo Lab). V2 ist die veröffentlichte Version.
 - **Musterkonzept und kompakte Leistungen** (04.12.2026): Im Cambo Lab ein Seitenbetrachter „So sieht Ihr Angebot aus“ mit dem 8-seitigen Musterkonzept (fiktiver Kunde Bergmann), Seitenauswahl, Pfeilen und Miniaturen (Download-Knopf am 04.12. wieder entfernt). Leistungen als schmale Karten in zwei Spalten mit kleinem Bild links.
-- **Cambo Lab mit echten Links** (04.12.2026): KlickUmi (klickumi.de) und LuvLee (luvlee-amber.vercel.app) als eigene Apps mit Bildern aus dem Grafikpaket, Timber & Soul (demo-schreinerei-five.vercel.app) und Ember & Bean (demo-cafe-six.vercel.app) als fiktive Designstudien. Übrige Karten entfernt.
+- **Cambo Lab mit echten Links** (04.12.2026): KlickUmi (klickumi.de) und LuvLee (luvlee-amber.vercel.app) als eigene Apps mit Bildern aus dem Grafikpaket, Timber & Soul (demo-schreinerei-five.vercel.app) und Ember & Bean (demo-cafe-six.vercel.app; am 04.12. durch Pixelwerk ersetzt) als fiktive Designstudien. Übrige Karten entfernt.
 - **Bilder nachjustiert** (04.12.2026): „Warum Cambo?“ wieder mit Logo-Grafik, Branchen-Abschnitt ohne Bild, Karten-Bilder im Format 4:3, damit Webseiten- und App-Bild ganz zu sehen sind, neues Bild „Digitale Rechnungsverwaltung“ bei E-Rechnung.
 - **Grafikpaket eingebaut, helles Design sanfter, Cambo Lab erweitert** (04.12.2026): Bilder in Leistungen, Branchen, „Warum Cambo?“ und Startbild (hell: Sonnenaufgang); Cambo Lab mit 6 Karten (Designstudien & Demos, vorbereitet für Referenzen mit Link); helles Design mit Salbei, weichen Schatten und runderen Ecken.
 - **Version 2 angelegt** (04.12.2026): komplette Website im Look des Redesigns (Waldgrün, Creme, Limette), Foto-Startbild „Große Ideen. Für kleine Unternehmen.“, Wortmarke cambo.apps, nummerierte Abschnitte, Cambo Lab mit Designstudien, neue Icons und neues Vorschaubild. Alle Inhalte und Funktionen aus Version 1 bleiben.
