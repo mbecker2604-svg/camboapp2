@@ -1332,6 +1332,7 @@ export default function Showcase({ page = false }) {
         </div>
 
         <DesignStudies />
+        <ConceptViewer />
       </div>
     </section>
   )
@@ -1390,6 +1391,71 @@ function DesignStudies() {
           </div>
         </div>
       )}
+    </div>
+  )
+}
+
+// V2: Musterkonzept (fiktiver Kunde) als Seitenbetrachter – zeigt, wie ein Angebot aussieht
+const conceptSteps = [
+  { page: 1, label: 'Titel: drei Designrichtungen' },
+  { page: 2, label: 'Briefing aus dem Erstgespräch' },
+  { page: 3, label: 'Design 1 · Visitenkarte' },
+  { page: 4, label: 'Design 2 · Standard (Empfehlung)' },
+  { page: 5, label: 'Design 3 · Plus' },
+  { page: 6, label: 'Festpreise im Vergleich' },
+  { page: 7, label: 'Optional: App-Modul' },
+  { page: 8, label: 'Ablauf bis zur Veröffentlichung' },
+]
+
+function ConceptViewer() {
+  const [page, setPage] = useState(1)
+  const go = (n) => setPage(Math.min(8, Math.max(1, n)))
+  return (
+    <div className="v2-concept">
+      <div className="v2-concept-intro reveal">
+        <p className="eyebrow">Musterkonzept · fiktiver Kunde</p>
+        <h3>So sieht Ihr Angebot aus</h3>
+        <p>
+          Nach dem Erstgespräch bekommen Sie ein Konzept mit echten Entwürfen statt einer Preisliste: drei Designrichtungen für Ihre Website, jeweils mit Festpreis. Hier am Beispiel des erfundenen SHK-Betriebs Bergmann.
+        </p>
+        <ol className="v2-concept-steps">
+          {conceptSteps.map((st) => (
+            <li key={st.page}>
+              <button className={page === st.page ? 'is-on' : ''} onClick={() => setPage(st.page)}>
+                <span>{String(st.page).padStart(2, '0')}</span>
+                {st.label}
+              </button>
+            </li>
+          ))}
+        </ol>
+        <div className="v2-concept-actions">
+          <a className="btn" href={asset('/designkonzept-beispiel.pdf')} target="_blank" rel="noopener noreferrer">
+            Konzept als PDF <span aria-hidden="true">↗</span>
+          </a>
+          <a className="btn btn-ghost" href={href('/#kontakt')}>
+            Eigenes Konzept anfragen
+          </a>
+        </div>
+      </div>
+      <div className="v2-concept-viewer reveal">
+        <div className="v2-concept-page">
+          <img key={page} src={asset(`/images/konzept/seite-${page}.webp`)} alt={`Musterkonzept, Seite ${page} von 8: ${conceptSteps[page - 1].label}`} />
+        </div>
+        <button className="v2-concept-nav prev" onClick={() => go(page - 1)} disabled={page === 1} aria-label="Vorherige Seite">
+          ‹
+        </button>
+        <button className="v2-concept-nav next" onClick={() => go(page + 1)} disabled={page === 8} aria-label="Nächste Seite">
+          ›
+        </button>
+        <div className="v2-concept-thumbs">
+          {conceptSteps.map((st) => (
+            <button key={st.page} className={page === st.page ? 'is-on' : ''} onClick={() => setPage(st.page)} aria-label={`Seite ${st.page}`}>
+              <img src={asset(`/images/konzept/mini-${st.page}.webp`)} alt="" loading="lazy" />
+            </button>
+          ))}
+        </div>
+        <p className="v2-concept-note">Seite {page} von 8 · Musterkonzept für einen fiktiven Kunden, Fotos KI-generiert.</p>
+      </div>
     </div>
   )
 }
